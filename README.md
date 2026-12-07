@@ -28,14 +28,8 @@ I build my own ERP, and customize, implement and support Microsoft Dynamics 365,
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center"><a href="https://github.com/shamilsuraweera"><img width="100%" src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"></a></td>
-<td align="center"><a href="https://github.com/shamilsuraweera"><img width="100%" src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages"></a></td>
-</tr>
-<tr>
-<td align="center" colspan="2"><a href="https://github.com/shamilsuraweera"><img width="60%" src="profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time"></a></td>
-</tr>
-</table>
+<a href="https://github.com/shamilsuraweera"><img width="31%" src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"></a>
+<a href="https://github.com/shamilsuraweera"><img width="31%" src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages"></a>
+<a href="https://github.com/shamilsuraweera"><img width="31%" src="profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time"></a>
 
 </div>
