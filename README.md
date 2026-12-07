@@ -29,5 +29,6 @@ I build my own ERP, and customize, implement and support Microsoft Dynamics 365,
 <div align="center">
 
 <a href="https://github.com/shamilsuraweera"><img height="130" src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats"></a>
+<a href="https://github.com/shamilsuraweera"><img height="130" src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages"></a>
 
 </div>
