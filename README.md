@@ -7,7 +7,7 @@ A versatile professional with expertise in Enterprise Resource Planning (ERP) so
 **Microsoft Dynamics 365 | Odoo | SAP | Cortex ERP**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shamilsuraweera-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shamilsuraweera)
-[![GitHub](https://img.shields.io/badge/GitHub-shamilsuraweera-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shamilsuraweera)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shamilsuraweera.github.io-0A0A0A?style=flat-square&logo=githubpages&logoColor=white)](https://shamilsuraweera.github.io/)
 [![Email](https://img.shields.io/badge/Email-shamilsuraweera%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shamilsuraweera@gmail.com)
 
 </div>
